@@ -1,0 +1,2 @@
+# Config files should only be included by PHP, never opened in the browser.
+Require all denied

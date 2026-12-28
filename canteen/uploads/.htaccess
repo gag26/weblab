@@ -1,0 +1,4 @@
+# Block PHP files if someone uploads a script renamed as an image.
+<FilesMatch "\.php$">
+  Require all denied
+</FilesMatch>
